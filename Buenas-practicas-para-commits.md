@@ -1,6 +1,4 @@
 
-# Buenas Prácticas para Escribir Mensajes de Commit
-
 El mensaje de commit debe ser **escaneable**, **claro** y **entendible** para cualquier persona que participe en el proyecto, ya sea actual o en el futuro.
 
 A continuación se presentan **6 reglas fundamentales** que deben seguirse.

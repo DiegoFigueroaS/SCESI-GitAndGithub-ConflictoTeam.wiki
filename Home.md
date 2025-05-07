@@ -1,13 +1,12 @@
 Bienvenido a la Wiki del equipo Conflicto
-
+Aquí encontrarás toda la documentación relacionada con el proyecto.
+---
 # Integrantes
 - Diego Hernan Figueroa Sevillano
 - []
 - []
 - []
-
-Aquí encontrarás toda la documentación relacionada con el proyecto.
-
+---
 # Contenido
 
 - [Flujo de trabajo Gitflow](Flujo-de-trabajo-Gitflow)

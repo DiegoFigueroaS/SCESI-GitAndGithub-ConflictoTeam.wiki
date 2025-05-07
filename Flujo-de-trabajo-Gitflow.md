@@ -1,4 +1,3 @@
-# Flujo de trabajo Gitflow para el Proyecto
 
 Este documento define el flujo de trabajo Gitflow que utilizaremos para mantener un desarrollo organizado, estable y escalable.
 

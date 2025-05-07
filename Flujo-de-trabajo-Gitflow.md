@@ -1,19 +1,19 @@
 
 Este documento define el flujo de trabajo Gitflow que utilizaremos para mantener un desarrollo organizado, estable y escalable.
 
-## Estructura de ramas
+# Estructura de ramas
 
 - `main`: Rama principal. Contiene siempre el código de producción estable.
 - `develop`: Rama de integración y desarrollo continuo.
 
-### Ramas auxiliares
+## Ramas auxiliares
 
 - `feature/[número-de-tarea]/[descripción-kebab-case]`: Para el desarrollo de nuevas funcionalidades o tareas.
 - `bugfix/[número-de-tarea]/[descripción-kebab-case]`: Para corregir errores encontrados en `develop`.
 - `hotfix/[número-de-tarea]/[descripción-kebab-case]`: Para corregir errores críticos directamente en producción (`main`).
 - `release/[versión]`: Para preparar versiones de producción.
 
-## Convenciones de nombres
+# Convenciones de nombres
 
 - Siempre usar `kebab-case` (minúsculas, palabras separadas por guiones) para la descripción de la rama.
 - El número de tarea debe ser solo el número, sin prefijos como "id-".
@@ -23,7 +23,7 @@ Este documento define el flujo de trabajo Gitflow que utilizaremos para mantener
 - `bugfix/15/fix-login-error`
 - `hotfix/20/hotfix-critical-payment-bug`
 
-## Flujo de trabajo básico
+# Flujo de trabajo básico
 
 1. **Crear una nueva funcionalidad**
    - Basarse en `develop`.

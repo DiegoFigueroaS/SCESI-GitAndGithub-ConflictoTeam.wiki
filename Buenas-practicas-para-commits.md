@@ -92,7 +92,7 @@ Adopta un estándar de prefijos para identificar rápidamente el tipo de cambio:
 
 ---
 
-# Ejemplo Completo para Realizar un Commit
+## Ejemplo Completo para Realizar un Commit
 
 ```
 # 1. Añades los cambios al staging area

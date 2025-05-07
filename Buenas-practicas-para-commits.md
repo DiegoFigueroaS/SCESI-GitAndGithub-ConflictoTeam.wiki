@@ -114,7 +114,7 @@ npx husky add .husky/commit-msg 'npx --no-install commitlint --edit "$1"'
 # Ejemplo Completo
 
 ```
-feat(ui): add modal button for room booking
+feat: add modal button for room booking
 
 this commit adds a new modal button that allows users to book rooms
 directly from the room list page. connected the button with the

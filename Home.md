@@ -1,4 +1,4 @@
-Bienvenido a la Wiki del equipo Conflicto
+# Bienvenido a la Wiki del equipo Conflicto
 
 # Integrantes
 - Diego Hernan Figueroa Sevillano

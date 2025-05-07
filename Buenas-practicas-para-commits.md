@@ -1,7 +1,7 @@
 
 El mensaje de commit debe ser **escaneable**, **claro** y **entendible** para cualquier persona que participe en el proyecto, ya sea actual o en el futuro.
 
-A continuación se presentan **6 reglas fundamentales** que deben seguirse.
+A continuación se presentan **5 reglas fundamentales** que deben seguirse.
 
 ---
 
@@ -92,34 +92,38 @@ Adopta un estándar de prefijos para identificar rápidamente el tipo de cambio:
 
 ---
 
-## 6. Considera usar herramientas automáticas
-
-- **Husky**: para lanzar validaciones automáticas antes de commits o pushes.
-- **Commitlint**: para asegurar que los commits sigan la convención definida.
-- **Commitizen**: para facilitar la escritura de commits semánticos de manera asistida.
-
-**Instalación rápida:**
-
-```bash
-npm install --save-dev husky @commitlint/{config-conventional,cli}
-npx husky install
-npm set-script prepare "husky install"
-npm run prepare
-
-npx husky add .husky/commit-msg 'npx --no-install commitlint --edit "$1"'
-```
-
----
-
-# Ejemplo Completo
+# Ejemplo Completo para Realizar un Commit
 
 ```
-feat: add modal button for room booking
+# 1. Añades los cambios al staging area
+git add .
 
-this commit adds a new modal button that allows users to book rooms
-directly from the room list page. connected the button with the
-backend API and added client-side validations for required fields.
+# 2. Realizas el commit escribiendo en imperativo, sin punto final, usando prefijo semántico
+git commit -m "feat(ui): add modal button to booking screen"
+
+# 3. Opcionalmente, si necesitas dar más contexto puedes hacerlo así:
+git commit
+
+# Esto abrirá el editor de texto, donde puedes estructurar tu commit así:
+
+feat(ui): add modal button to booking screen
+
+this commit adds a new modal button that opens a booking form
+for users to reserve rooms. it is connected with the backend
+API and handles form validation on the client side.
 ```
+```
+# Añadir cambios
+git add .
+
+# Commit corto, siguiendo las buenas prácticas
+git commit -m "feat(ui): add booking modal button"
+
+# Commit con título y cuerpo en un solo comando
+git commit -m "feat(ui): add booking modal button" -m "connects to backend and validates user input"
+
+```
+
 
 ---
 

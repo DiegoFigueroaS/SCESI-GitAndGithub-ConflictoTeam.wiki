@@ -6,7 +6,6 @@ Este documento define el flujo de trabajo Gitflow que utilizaremos para mantener
 
 - `main`: Rama principal. Contiene siempre el código de producción estable.
 - `develop`: Rama de integración. Aquí se integran las nuevas funcionalidades antes de ser promovidas a `main`.
-- `test`: Rama de pre-producción. Aquí se validan cambios importantes antes de pasar a `main`.
 
 ### Ramas auxiliares
 

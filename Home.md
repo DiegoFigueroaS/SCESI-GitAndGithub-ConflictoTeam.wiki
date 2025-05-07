@@ -11,4 +11,5 @@ Aquí encontrarás toda la documentación relacionada con el proyecto.
 # Contenido
 
 - [Flujo de trabajo Gitflow](Flujo-de-trabajo-Gitflow)
+- [Buenas practicas para commits](Buenas-practicas-para-commits)
 

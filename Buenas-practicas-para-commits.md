@@ -99,14 +99,14 @@ Adopta un estándar de prefijos para identificar rápidamente el tipo de cambio:
 git add .
 
 # 2. Realizas el commit escribiendo en imperativo, sin punto final, usando prefijo semántico
-git commit -m "feat(ui): add modal button to booking screen"
+git commit -m "feat: add modal button to booking screen"
 
 # 3. Opcionalmente, si necesitas dar más contexto puedes hacerlo así:
 git commit
 
 # Esto abrirá el editor de texto, donde puedes estructurar tu commit así:
 
-feat(ui): add modal button to booking screen
+feat: add modal button to booking screen
 
 this commit adds a new modal button that opens a booking form
 for users to reserve rooms. it is connected with the backend
@@ -117,10 +117,10 @@ API and handles form validation on the client side.
 git add .
 
 # Commit corto, siguiendo las buenas prácticas
-git commit -m "feat(ui): add booking modal button"
+git commit -m "feat: add booking modal button"
 
 # Commit con título y cuerpo en un solo comando
-git commit -m "feat(ui): add booking modal button" -m "connects to backend and validates user input"
+git commit -m "feat: add booking modal button" -m "connects to backend and validates user input"
 
 ```
 

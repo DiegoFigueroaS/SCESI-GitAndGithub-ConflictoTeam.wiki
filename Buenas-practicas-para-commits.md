@@ -5,7 +5,7 @@ A continuación se presentan **5 reglas fundamentales** que deben seguirse.
 
 ---
 
-## 1. Usa el verbo en imperativo (Add, Change, Fix, Remove, ...)
+# 1. Usa el verbo en imperativo (Add, Change, Fix, Remove, ...)
 
 - El mensaje debe describir **qué cambia el commit** en forma de orden, no en pasado ni en futuro.
 - El verbo debe ser en **presente imperativo**: "add", "fix", "remove", "update".
@@ -20,7 +20,7 @@ A continuación se presentan **5 reglas fundamentales** que deben seguirse.
 
 ---
 
-## 2. No uses punto final ni puntos suspensivos
+# 2. No uses punto final ni puntos suspensivos
 
 - Los títulos de los commits **no deben terminar en punto (`.`)** ni usar **puntos suspensivos (`...`)**.
 - La puntuación es innecesaria en el resumen breve.
@@ -34,7 +34,7 @@ A continuación se presentan **5 reglas fundamentales** que deben seguirse.
 
 ---
 
-## 3. Máximo 50 caracteres en el título del commit
+# 3. Máximo 50 caracteres en el título del commit
 
 - El resumen (el título) debe ser **conciso y directo**.
 - Si no puedes explicar el cambio en 50 caracteres, probablemente tu commit debería dividirse en varios.
@@ -47,7 +47,7 @@ A continuación se presentan **5 reglas fundamentales** que deben seguirse.
 
 ---
 
-## 4. Añade contexto adicional en el cuerpo del commit
+# 4. Añade contexto adicional en el cuerpo del commit
 
 - Si es necesario, añade detalles adicionales tras una línea en blanco.
 - El cuerpo del commit puede explicar el **por qué** y **cómo** del cambio.
@@ -64,7 +64,7 @@ on the client side.
 
 ---
 
-## 5. Usa prefijos semánticos en los commits
+# 5. Usa prefijos semánticos en los commits
 
 Adopta un estándar de prefijos para identificar rápidamente el tipo de cambio:
 
@@ -92,7 +92,7 @@ Adopta un estándar de prefijos para identificar rápidamente el tipo de cambio:
 
 ---
 
-## Ejemplo Completo para Realizar un Commit
+# Ejemplo Completo para Realizar un Commit
 
 ```
 # 1. Añades los cambios al staging area

@@ -9,7 +9,7 @@ Este documento define el flujo de trabajo Gitflow que utilizaremos para mantener
 
 ### Ramas auxiliares
 
-- `feature/[número-de-tarea]/[descripción-kebab-case]`: Para el desarrollo de nuevas funcionalidades o tareas (usando la ID de Trello).
+- `feature/[número-de-tarea]/[descripción-kebab-case]`: Para el desarrollo de nuevas funcionalidades o tareas.
 - `bugfix/[número-de-tarea]/[descripción-kebab-case]`: Para corregir errores encontrados en `develop`.
 - `hotfix/[número-de-tarea]/[descripción-kebab-case]`: Para corregir errores críticos directamente en producción (`main`).
 - `release/[versión]`: Para preparar versiones de producción.

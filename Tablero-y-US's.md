@@ -8,7 +8,7 @@ Este documento describe el flujo que seguirá cada User Story (US) en el proyect
 
 Puedes visualizar y gestionar las User Stories en nuestro tablero de Trello:
 
-🔗 [Acceso al tablero de Trello](AQUI-PEGA-EL-LINK-DE-TRELLO)
+🔗 [Acceso al tablero de Trello](https://trello.com/invite/b/681beb2f55a9ae6b8ff75ca0/ATTIa9ae0f92073337bc442cab36d1ec4536BC514DE9/scesi-conflictoteam)
 
 ---
 

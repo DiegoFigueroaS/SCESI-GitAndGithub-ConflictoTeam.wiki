@@ -10,4 +10,5 @@ Aquí encontrarás toda la documentación relacionada con el proyecto.
 
 - [Flujo de trabajo Gitflow](Flujo-de-trabajo-Gitflow)
 - [Buenas practicas para commits](Buenas-practicas-para-commits)
+- [Definicion de DoD y DoR](DoD-DoR)
 

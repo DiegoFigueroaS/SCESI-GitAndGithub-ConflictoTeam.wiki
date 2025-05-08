@@ -1,18 +1,18 @@
-# 📋 Ciclo de Vida de las User Stories (US)
+# Ciclo de Vida de las User Stories (US)
 
 Este documento describe el flujo que seguirá cada User Story (US) en el proyecto, utilizando el tablero de Trello.
 
 ---
 
-# 📌 Tablero de Trello
+# Tablero de Trello
 
 Puedes visualizar y gestionar las User Stories en nuestro tablero de Trello:
 
-🔗 [Acceso al tablero de Trello](https://trello.com/invite/b/681beb2f55a9ae6b8ff75ca0/ATTIa9ae0f92073337bc442cab36d1ec4536BC514DE9/scesi-conflictoteam)
+[Acceso al tablero de Trello](https://trello.com/invite/b/681beb2f55a9ae6b8ff75ca0/ATTIa9ae0f92073337bc442cab36d1ec4536BC514DE9/scesi-conflictoteam)
 
 ---
 
-# 🛠️ Flujo de una User Story
+# Flujo de una User Story
 
 Cada User Story seguirá este ciclo de vida en el tablero:
 
@@ -43,7 +43,7 @@ Cada User Story seguirá este ciclo de vida en el tablero:
 
 ---
 
-# ✅ Condiciones para avanzar entre estados
+# Condiciones para avanzar entre estados
 
 | Estado actual | Condiciones para moverse |
 |:---|:---|
@@ -54,7 +54,7 @@ Cada User Story seguirá este ciclo de vida en el tablero:
 
 ---
 
-# 🚀 Buenas prácticas en el tablero
+# Buenas prácticas en el tablero
 
 - Cada tarjeta debe tener un título claro, una descripción breve y, si es necesario, checklists de subtareas.
 - Se debe actualizar el estado de la tarjeta conforme avanza el trabajo.

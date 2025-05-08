@@ -1,4 +1,4 @@
-# 📋 Definition of Ready (DoR)
+# Definition of Ready (DoR)
 
 Una tarea o historia se considera lista para ser tomada en desarrollo si cumple con los siguientes criterios:
 
@@ -12,7 +12,7 @@ Una tarea o historia se considera lista para ser tomada en desarrollo si cumple 
 
 ---
 
-# 📋 Definition of Done (DoD)
+# Definition of Done (DoD)
 
 Un Pull Request o tarea se considera completamente terminada cuando cumple con:
 

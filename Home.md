@@ -8,7 +8,7 @@ Aquí encontrarás toda la documentación relacionada con el proyecto.
 - []
 # Contenido
 
-- [Gitflow](Flujo-de-trabajo-Gitflow)
+- [Gitflow](Gitflow)
 - [Buenas practicas para commits](Buenas-practicas-para-commits)
-- [Definicion de DoD y DoR](DoD-DoR)
+- [Definicion de DoD y DoR](DoD-y-DoR)
 - [Tablero, US's y el ciclo de vida de las Us's](Tablero-y-US's)

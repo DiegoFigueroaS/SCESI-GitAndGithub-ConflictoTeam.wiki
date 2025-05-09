@@ -2,10 +2,10 @@ Bienvenido a la Wiki del equipo Conflicto
 Aquí encontrarás toda la documentación relacionada con el proyecto.
 
 # Integrantes
-- Diego Hernan Figueroa Sevillano
-- []
-- []
-- []
+1. Diego Hernan Figueroa Sevillano
+2. André Helian Aldunate Guzmán 
+3. Dylan Fabricio Cossio Rocha 
+4. Bladimir luna corrales
 # Contenido
 
 - [Gitflow](Gitflow)

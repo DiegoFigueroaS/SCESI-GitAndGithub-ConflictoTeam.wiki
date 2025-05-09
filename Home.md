@@ -1,4 +1,5 @@
 Bienvenido a la Wiki del equipo Conflicto
+
 Aquí encontrarás toda la documentación relacionada con el proyecto.
 
 # Integrantes
